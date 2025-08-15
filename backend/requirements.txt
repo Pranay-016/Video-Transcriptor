@@ -1,0 +1,9 @@
+fastapi
+uvicorn
+pydantic
+yt-dlp
+pytesseract
+openai-whisper
+ffmpeg-python
+python-multipart
+Pillow
